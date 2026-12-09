@@ -1,6 +1,0 @@
-[Oratio]
-Deus, qui in tuae caritátis exémplum, ad fidélium redemptiónem sanctos Petrum et Raymundum Ecclésiam tuam nova prole fecundáre divínitus docuísti: ipsorum nobis intercessióne concéde; a peccáti servitúte solútis, in caelesti pátria perpétua libertáte gaudére.
-$Qui vivis
-
-[Ant 2]
-Fulgébunt justi * sicut sol in conspéctu Dei.

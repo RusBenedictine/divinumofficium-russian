@@ -1,5 +1,0 @@
-[Officium]
-Conversion de S. Paul Apôtre
-
-[Responsory3]
-@Sancti/06-30:Responsory2
