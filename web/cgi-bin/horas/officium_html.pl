@@ -58,8 +58,6 @@ PrintTag
     $output .= par_c(<<"PrintTag");
 $compone
 &ensp;
-<A HREF="#" onclick="callmissa();">Sancta Missa</A>
-&ensp;
 <LABEL FOR="date" CLASS="offscreen">Date</LABEL>
 <INPUT TYPE="TEXT" ID="date" NAME="date" VALUE="$date1" SIZE="10">
 <A HREF="#" onclick="prevnext(-1)">&darr;</A>
@@ -138,12 +136,11 @@ SubmitTag
   $output .= par_c("<INPUT TYPE=SUBMIT VALUE='Procede' ONCLICK='$submit'>");
 }
 
-# for Pofficium Options Sancta Missa Ordo
+# for Pofficium Options Ordo
 sub pmenu {
   return <<"PrintTag";
 <A HREF="Pofficium.pl?date1=$date1&command=setupparameters&pcommand=$command&version=$version&lang2=$lang2&votive=$votive">
 Options</A>&ensp;
-<A HREF="#" onclick="callmissa();">Sancta Missa</A>&ensp;
 <A HREF="#" onclick="callkalendar();">Ordo</A>
 PrintTag
 }

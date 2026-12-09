@@ -29,9 +29,9 @@ bbtbbbtcccccnnbbbbbttbot
 
 [general]
 $expand='tota';;
-$version='Rubrics 1960 - 1960';;
+$version='Monastic Tridentinum 1617';;
 $dioecesis='Generale';;
-$lang2='English';;
+$lang2='Russian';;
 $votive='Hodie';;
 
 [generalcheck]
@@ -39,8 +39,8 @@ ooooo
 
 [generalc]
 $expand='tota';;
-$version='Divino Afflatu';;
-$version2='Rubrics 1960 - 1960';;
+$version='Monastic Tridentinum 1617';;
+$version2='Monastic Tridentinum 1617';;
 $dioecesis='Generale';;
 $langc='Latin';;
 $votive='Hodie';;
