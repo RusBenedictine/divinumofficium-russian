@@ -18,17 +18,7 @@ LOG_PREFIX="[warm-ordo-cache]"
 
 # All canonical rubrical versions from data.txt
 VERSIONS=(
-    "Tridentine - 1570"
-    "Tridentine - 1888"
-    "Divino Afflatu - 1939"
-    "Divino Afflatu - 1954"
-    "Reduced - 1955"
-    "Rubrics 1960 - 1960"
-    "Rubrics 1960 - 2020 USA"
     "Monastic Tridentinum 1617"
-    "Monastic Divino 1930"
-    "Monastic - 1963"
-    "Ordo Praedicatorum - 1962"
 )
 
 # -----------------------------------------------------------------------------

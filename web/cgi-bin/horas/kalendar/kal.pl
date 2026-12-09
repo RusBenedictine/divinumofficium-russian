@@ -169,7 +169,6 @@ sub html_header {
 </H1>
 <P ALIGN="CENTER">
 <A HREF="#" onclick="callbrevi();">Divinum Officium</A>&nbsp;&ensp;
-<A HREF="#" onclick="callmissa();">Sancta Missa</A>&nbsp;&ensp;
 <A HREF="#" onclick="setkm(0);">Ordo</A>
 </P><P ALIGN="CENTER">
 PrintTag

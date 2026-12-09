@@ -103,7 +103,7 @@ set_runtime_options('parameters');    # priest, lang1 ... etc
 $setupsave = savesetup(1);
 $setupsave =~ s/\r*\n*//g;
 
-our $version1 = check_version(our $version) || (error("Unknown version: $version1") && 'Rubrics 1960 - 1960');
+our $version1 = check_version(our $version) || (error("Unknown version: $version1") && 'Monastic Tridentinum 1617');
 our $version2 = check_version($version2) || '';
 our $dioecesis = strictparam('dioecesis') || 'Generale';
 if ($version1 eq $version2) { $version2 = 'Divino Afflatu - 1954'; }
