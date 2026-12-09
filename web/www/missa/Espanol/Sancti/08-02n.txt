@@ -1,5 +1,0 @@
-[Officium]
-S. Eusebio de Vercelli, obispo
-
-[Rule]
-vide C4;

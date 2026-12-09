@@ -1,9 +1,0 @@
-[Officium]
-Martes en la semana XXII después de Pentecostés
-
-[Rule]
-Oratio Dominica
-Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;
-
-[Rank]
-;;Feria;;1

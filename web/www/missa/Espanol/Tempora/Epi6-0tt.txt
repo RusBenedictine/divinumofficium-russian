@@ -1,7 +1,0 @@
-@Tempora/Epi6-0
-
-[Officium]
-Domingo VI sobrante después de Epifanía
-
-[Rank]
-;;Simplex Dominica anticipata;;1.5

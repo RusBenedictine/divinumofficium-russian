@@ -1,5 +1,0 @@
-[Officium]
-Mercredi de la semaine de la Sexagésime
-
-[Graduale]
-@Tempora/Quadp2-0:GradualeF

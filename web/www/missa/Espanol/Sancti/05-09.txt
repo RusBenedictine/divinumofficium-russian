@@ -1,7 +1,0 @@
-[Officium]
-S. Gregorio Nacianceno, Obispo, Confesor y Doctor de la Iglesia
-(sed rubrica tridentina)
-S. Gregorio Nacianceno, Obispo y Confesor
-
-[Name]
-Gregorio

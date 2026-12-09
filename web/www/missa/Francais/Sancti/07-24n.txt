@@ -1,6 +1,0 @@
-[Officium]
-S. Charbel Makhluf, Ermite
-
-[Rule]
-vide C5;
-Gloria
