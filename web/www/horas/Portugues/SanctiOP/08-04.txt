@@ -1,2 +1,0 @@
-[Versum 1]
-@Commune/C2a:Versum 0:s/N\./Domingos/

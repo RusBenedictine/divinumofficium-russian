@@ -1,5 +1,0 @@
-[Officium]
-Vigile de S. Thomas, Apôtre
-
-[Name]
-Thomas
