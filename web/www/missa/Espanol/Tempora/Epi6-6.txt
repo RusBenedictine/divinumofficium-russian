@@ -1,6 +1,0 @@
-[Officium]
-Sábado en la semana VI después de Epifanía
-
-[Rule]
-vide Epi6-0
-Suffragium=Maria2;Papa,Ecclesiæ;;

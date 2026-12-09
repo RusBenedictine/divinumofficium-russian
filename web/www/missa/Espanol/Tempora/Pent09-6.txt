@@ -1,9 +1,0 @@
-[Officium]
-Sábado segundo en la semana IX después de Pentecostés
-
-[Rank]
-;;Feria;;1
-
-[Rule]
-Oratio Dominica
-Suffr=Sanctorum;Maria3,Ecclesiæ,Papa;;

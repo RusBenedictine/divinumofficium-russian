@@ -1,8 +1,0 @@
-[Officium]
-S. Isidoro, Obispo, Confesor y Doctor de la Iglesia
-
-[Name]
-Isidoro
-
-[Nomen]
-Isidoro
